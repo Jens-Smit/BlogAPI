@@ -1,9 +1,9 @@
 {
-    "name": "symfony/website-skeleton",
+    "name": "jenssmit/blogapi",
    
     "type": "project",
     "license": "Apache-2.0",
-    "description": "A skeleton to start a new Symfony website",
+    "description": "Production-ready blog API built with Symfony 7: JWT and refresh tokens, rate limiting, HTTP-only cookie validation, and an MCP server for AI assistants.",
     "minimum-stability": "stable",
     "prefer-stable": true,
     "require": {
