@@ -1185,7 +1185,7 @@ tail -f var/log/prod.log
 
 ## 📄 Lizenz
 
-Dieses Projekt ist unter der MIT-Lizenz lizenziert.
+Dieses Projekt ist unter der [Apache License 2.0](LICENSE) lizenziert.
 
 **WICHTIG für Production-Nutzung:**
 - Du bist selbst verantwortlich für Security-Updates
