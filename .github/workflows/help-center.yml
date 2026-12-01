@@ -14,7 +14,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{ github.repository }}/help-center
+  IMAGE_NAME: jens-smit/blogapi/help-center
 
 concurrency:
   group: help-center-${{ github.ref }}
