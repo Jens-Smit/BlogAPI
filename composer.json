@@ -2,7 +2,7 @@
     "name": "symfony/website-skeleton",
    
     "type": "project",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "description": "A skeleton to start a new Symfony website",
     "minimum-stability": "stable",
     "prefer-stable": true,
